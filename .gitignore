@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Trained checkpoints should stay local.
+*.pt
+*.pth
+saved_models/
+english_bpe_tokenizer.model
+english_bpe_tokenizer.vocab
+english_bpe_training_corpus.txt
+urdu_bpe_tokenizer.model
+urdu_bpe_tokenizer.vocab
+urdu_bpe_training_corpus.txt
+
+# Local data and generated artifacts.
+data/
+gui_results/

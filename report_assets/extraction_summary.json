@@ -1,0 +1,23 @@
+{
+  "saved_assets": [
+    "transformer_tuning_cv_loss.png",
+    "transformer_train_val_loss.png",
+    "attention_heatmap_single.png",
+    "attention_heatmap_multihead.png",
+    "lstm_train_val_loss.png",
+    "lstm_accuracy_curve.png",
+    "translation_quality_comparison.png",
+    "inference_speed_comparison.png",
+    "gui_transformer_result.png",
+    "gui_lstm_result.png"
+  ],
+  "transformer_best_val_loss": 4.411,
+  "transformer_parameters": 7571712,
+  "lstm_best_val_loss": 5.2229,
+  "lstm_best_val_perplexity": 185.48,
+  "lstm_training_time_seconds": 581.19,
+  "estimated_transformer_training_time_seconds": 871.7850000000001,
+  "attention_source_pieces": "<SOS> ▁and ▁to ▁them ▁it ▁was ▁given ▁that ▁they ▁should ▁not ▁kill ▁them ▁, ▁but ▁that ▁they ▁should ▁be ▁torment ed ▁five ▁months ▁: ▁and ▁their ▁torment ▁was ▁as ▁the",
+  "attention_target_pieces": "▁اور ▁انہیں ▁انہیں ▁دی ▁کہ ▁اس ▁کے ▁اس ▁کے ▁اس ▁کے ▁اس ▁کے ▁اس ▁کے ▁اس ▁کے ▁اس ▁کے ▁اس ▁کے ▁اس ▁کے ▁عذاب ▁اس ▁عذاب ▁اس ▁کی ▁جو ▁عذاب",
+  "attention_generated_urdu": "اور انہیں انہیں دی کہ اس کے اس کے اس کے اس کے اس کے اس کے اس کے اس کے اس کے عذاب اس عذاب اس کی جو عذاب عذاب عذاب اس سے اس سے اس کو جس کی جس کی جس میں دیا جس کو اس میں اس میں اس میں اس میں اس میں اس میں اس ۔"
+}
